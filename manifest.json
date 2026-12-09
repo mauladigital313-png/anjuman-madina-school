@@ -1,0 +1,16 @@
+{
+  "name": "अंजुमन मदीना अरबी स्कूल — हाज़िरी व माहवार रिकॉर्ड",
+  "short_name": "अंजुमन हाज़िरी",
+  "description": "अंजुमन मदीना अरबी स्कूल के बच्चों की रोज़ाना हाज़िरी, सबक, यूनिफॉर्म, माहवार रिकॉर्ड और Google Sheets लाइव सिंक ऐप।",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F6FA",
+  "theme_color": "#0B3B5B",
+  "lang": "hi",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
