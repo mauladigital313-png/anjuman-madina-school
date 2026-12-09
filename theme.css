@@ -1,0 +1,65 @@
+/* ==================== ROYAL SAPPHIRE & WARM PEARL BENTO THEME ==================== */
+html { font-size: 16px; transition: font-size 0.15s ease; }
+html.font-lg { font-size: 18px; }
+html.font-xl { font-size: 20px; }
+
+html, body {
+  font-family: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+  background-color: #F3F6FA;
+  color: #0F172A;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+
+.sapphire-hero {
+  background: linear-gradient(135deg, #082F49 0%, #0B3B5B 50%, #0369A1 100%);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 14px 32px -10px rgba(11, 59, 91, 0.35);
+}
+
+.sapphire-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 85% 20%, rgba(251, 191, 36, 0.16) 0%, transparent 45%),
+                    radial-gradient(circle at 15% 90%, rgba(234, 88, 12, 0.14) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.bento-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 16px -6px rgba(15, 23, 42, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.bento-card:hover { box-shadow: 0 10px 24px -8px rgba(11, 59, 91, 0.12); }
+.bento-card:active { transform: scale(0.994); }
+
+.glass-chip {
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.terracotta-bar {
+  background: linear-gradient(90deg, #0B3B5B 0%, #0284C7 45%, #EA580C 75%, #F59E0B 100%);
+  height: 3.5px;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes slideUpFade {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.toast-anim { animation: slideUpFade 0.22s ease-out forwards; }
+
+@keyframes modalPop {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+.modal-anim { animation: modalPop 0.18s ease-out forwards; }
+
+.safe-pb { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
